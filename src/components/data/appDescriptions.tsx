@@ -21,6 +21,23 @@ export const descriptions = {
     </ul>
   `,
 
+"peajes-argentina": `
+    <p class="mb-4">Aplicación Kotlin Multiplatform para consultar tarifas TelePASE y efectivo en rutas y autopistas de Argentina, registrar cruces automáticamente en viaje y conciliar resúmenes mensuales.</p>
+    
+    <h4 class="text-sm font-bold text-blue-500 dark:text-blue-400 mb-2 mt-4 uppercase tracking-wider">Proyecto y Producto</h4>
+    <ul class="list-disc pl-5 space-y-1.5 mb-4 marker:text-blue-500">
+      <li>Base offline-first con <strong>22 corredores viales y 158 estaciones</strong> de todo el país, filtros por provincia y estimador pre-viaje (ida / ida y vuelta).</li>
+      <li>Detección híbrida por GPS para pórticos <strong>Free Flow</strong> y cabinas manuales, con ventana flotante sobre Google Maps/Waze y anulación en 1 toque ("Fue colectora").</li>
+      <li>Modelo Freemium ético mediante <strong>RevenueCat</strong> (pase PRO de pago único) con exportación a PDF/CSV y conciliación bancaria.</li>
+    </ul>
+    
+    <h4 class="text-sm font-bold text-blue-500 dark:text-blue-400 mb-2 mt-4 uppercase tracking-wider">Desafío Técnico</h4>
+    <ul class="list-disc pl-5 space-y-1.5 marker:text-blue-500">
+      <li>Motor tarifario local capaz de resolver categorías vehiculares, horario pico por sentido y feriados nacionales, y descuentos escalonados por tramos mensuales.</li>
+      <li>Arquitectura multiplataforma compartida con <strong>Compose Multiplatform, Room/SQLite y Koin</strong>, más Foreground Service con overlay flotante y PiP en Android.</li>
+    </ul>
+  `,
+
 "uk-fuels": `
     <p class="mb-4">Herramienta móvil enfocada en el mercado del Reino Unido, diseñada para optimizar el gasto de combustible (gasolina y diésel) mediante un mapa interactivo en tiempo real. Funciona de manera <strong>100% anónima y privada</strong>, garantizando la privacidad del usuario al no requerir creación de cuenta ni recolección de datos personales.</p>
     

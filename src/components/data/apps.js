@@ -17,6 +17,29 @@ export const misApps = [
          },
     technologies: ["Kotlin", "Swift", "Jetpack Compose", "SwiftUI", "MVVM", "Dagger Hilt", "Supabase", "Firebase", "Admob"],  },
 
+  {
+    id: "peajes-argentina",
+    isFeatured: false,
+    name: "Peajes Argentina",
+    description: "Tarifas TelePASE vigentes, detección GPS de cruces y conciliación de peajes en toda la Argentina.",
+    fullDescription: "",
+    logo: "/assets/peajesargentina/iconoPeajesArgentina.png",
+    rating: { score: 5.0, count: 1 },
+    downloads: "Nuevo",
+    version: "1.0.0",
+    releaseDate: "Diciembre 2026",
+    technologies: ["Kotlin Multiplatform", "Compose Multiplatform", "SwiftUI", "Room", "Koin", "RevenueCat", "Firebase"],
+    screenshots: {
+      iphone: [],
+      ipad: []
+    },
+    storeLinks: {
+      apple: "",
+      google: "https://play.google.com/store/apps/details?id=com.app.peajesargentina",
+      web: "/peajesargentina"
+    }
+  },
+
 
     {
     id: "donde-repostar",

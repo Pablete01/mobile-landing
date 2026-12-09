@@ -1,0 +1,120 @@
+---
+import Layout from "../../layouts/Layout.astro";
+
+const privacyAppData = {
+    name: "Peajes Argentina - Política de Privacidad",
+    description: "Política de Privacidad de la aplicación móvil Peajes Argentina desarrollada por El Mate Company.",
+    logo: "/assets/peajesargentina/iconoPeajesArgentina.png",
+    storeLinks: {
+        apple: "",
+        google: "https://play.google.com/store/apps/details?id=com.app.peajesargentina"
+    }
+};
+---
+
+<Layout
+    title="Política de Privacidad | Peajes Argentina"
+    description={privacyAppData.description}
+    appData={privacyAppData}
+    lang="es-AR"
+>
+    <div class="max-w-4xl mx-auto px-4 py-20 mt-16">
+        <div class="flex items-center gap-4 mb-6">
+            <img
+                src="/assets/peajesargentina/iconoPeajesArgentina.png"
+                alt="Ícono de Peajes Argentina"
+                class="w-16 h-16 rounded-2xl shadow-md border border-[#75AADB]/40"
+            />
+            <div>
+                <span class="text-xs font-bold uppercase tracking-wider text-[#5CA2D8]">El Mate Company</span>
+                <h1 class="text-3xl md:text-5xl font-black tracking-tight text-gray-900 dark:text-white">
+                    Política de Privacidad
+                </h1>
+            </div>
+        </div>
+
+        <p class="text-sm text-gray-500 dark:text-gray-400 mb-8 font-semibold">
+            Última actualización: Diciembre 2026 • Vigente desde: Diciembre 2026
+        </p>
+
+        <div class="text-base md:text-lg text-gray-600 dark:text-gray-300 leading-relaxed space-y-6">
+            <p>
+                Esta Política de Privacidad describe cómo la aplicación móvil <strong>Peajes Argentina</strong> (la "App"), desarrollada y publicada por <strong>El Mate Company</strong>, maneja y protege tu información.
+            </p>
+
+            <h2 class="text-2xl font-bold text-gray-900 dark:text-white mt-10 mb-4">1. Uso sin registro y datos guardados en tu teléfono</h2>
+            <p>
+                Peajes Argentina no requiere crear una cuenta, iniciar sesión ni ingresar datos personales para funcionar. Toda tu información —como tus vehículos, patentes, viajes realizados, historial de peajes pasados, conciliaciones y preferencias de tema— se guarda <strong>de forma local en tu teléfono</strong>. No subimos tu historial ni tus recorridos a servidores externos.
+            </p>
+
+            <h2 class="text-2xl font-bold text-gray-900 dark:text-white mt-10 mb-4">2. Permisos que solicita la aplicación</h2>
+
+            <h3 class="text-xl font-semibold text-gray-800 dark:text-gray-100 mt-6 mb-2">a. Ubicación GPS (en uso y en segundo plano)</h3>
+            <p>
+                La App solicita acceso a la ubicación de tu dispositivo únicamente para:
+            </p>
+            <ul class="list-disc pl-6 space-y-2">
+                <li>Mostrar tu posición en el mapa de corredores y peajes cercanos.</li>
+                <li>Detectar automáticamente cuándo atravesás una cabina o pórtico de peaje mientras tenés un viaje iniciado en la App.</li>
+                <li>Seguir detectando peajes si minimizás la App para usar Google Maps, Waze o apagás la pantalla durante el viaje (solo cuando otorgás el permiso de ubicación en segundo plano y tenés un viaje activo).</li>
+            </ul>
+            <p class="text-sm text-gray-500 dark:text-gray-400 italic">
+                Cuando no tenés un viaje iniciado, la App no rastrea tu recorrido en segundo plano ni vende ni comparte tu ubicación con terceros.
+            </p>
+
+            <h3 class="text-xl font-semibold text-gray-800 dark:text-gray-100 mt-6 mb-2">b. Mostrar sobre otras apps y notificaciones</h3>
+            <p>
+                Si activás este permiso opcional, la App muestra una pequeña ventana flotante sobre otras aplicaciones (como Google Maps o Waze) para que veas el gasto del viaje y puedas anular una detección si pasaste por colectora. Las notificaciones se usan para mantener visible el viaje activo en curso.
+            </p>
+
+            <h2 class="text-2xl font-bold text-gray-900 dark:text-white mt-10 mb-4">3. Reportes opcionales de tarifas o errores</h2>
+            <p>
+                Dentro de la App podés enviar de forma voluntaria un reporte sobre una tarifa desactualizada o un nuevo peaje. En ese caso se envía únicamente la información que cargues en el formulario (detalle del reporte y, solo si elegís adjuntarlo, tu ubicación en ese momento o un correo de contacto).
+            </p>
+
+            <h2 class="text-2xl font-bold text-gray-900 dark:text-white mt-10 mb-4">4. Servicios de terceros</h2>
+            <p>
+                Para brindar mapas, actualizaciones de tarifas, pagos y estabilidad, la App utiliza los siguientes servicios que pueden procesar identificadores técnicos del dispositivo:
+            </p>
+            <ul class="list-disc pl-6 space-y-2">
+                <li><strong>Google Maps:</strong> para mostrar el mapa interactivo de rutas y estaciones en Android.</li>
+                <li><strong>Google Play Store / Apple App Store y RevenueCat:</strong> para procesar y validar de forma segura la compra única de <em>Peajes Argentina PRO</em>. La App nunca accede ni almacena los datos de tu tarjeta o medio de pago.</li>
+                <li><strong>Firebase (Google):</strong> para registrar reportes anónimos de errores técnicos (fallos de la App) y métricas generales de estabilidad y actualización de tarifas.</li>
+            </ul>
+
+            <h2 class="text-2xl font-bold text-gray-900 dark:text-white mt-10 mb-4">5. Control y eliminación de tus datos</h2>
+            <p>
+                Tenés control total sobre la información guardada en la App:
+            </p>
+            <ul class="list-disc pl-6 space-y-2">
+                <li>Podés eliminar peajes, viajes o vehículos individuales en cualquier momento desde el historial o ajustes de la App.</li>
+                <li>Podés revocar los permisos de ubicación o ventana flotante desde los ajustes del sistema de tu teléfono.</li>
+                <li>Al desinstalar la aplicación, todos los datos almacenados de forma local en tu teléfono se eliminan de manera permanente.</li>
+            </ul>
+
+            <h2 class="text-2xl font-bold text-gray-900 dark:text-white mt-10 mb-4">6. Privacidad de menores</h2>
+            <p>
+                Peajes Argentina está destinada a conductores y público general. No recopilamos de manera consciente datos personales de menores de 13 años.
+            </p>
+
+            <h2 class="text-2xl font-bold text-gray-900 dark:text-white mt-10 mb-4">7. Cambios en esta política</h2>
+            <p>
+                Podemos actualizar esta Política de Privacidad para reflejar mejoras en la App o requisitos legales. Cualquier cambio será publicado en esta misma página con su fecha de actualización.
+            </p>
+
+            <h2 class="text-2xl font-bold text-gray-900 dark:text-white mt-10 mb-4">8. Contacto</h2>
+            <p>
+                Si tenés dudas o consultas sobre esta Política de Privacidad o sobre el tratamiento de tus datos, podés escribirnos a:
+            </p>
+            <div class="bg-gray-50 dark:bg-gray-800/50 p-6 rounded-2xl border border-gray-200 dark:border-gray-700">
+                <p class="font-bold text-gray-900 dark:text-white">El Mate Company</p>
+                <p class="text-[#5CA2D8] font-semibold">
+                    <a href="mailto:elmatecompany@gmail.com" class="hover:underline">elmatecompany@gmail.com</a>
+                </p>
+                <p class="text-gray-500 dark:text-gray-400 text-sm mt-1">
+                    Sitio web: <a href="https://www.elmatecompany.com/peajesargentina" class="underline">www.elmatecompany.com/peajesargentina</a>
+                </p>
+            </div>
+        </div>
+    </div>
+</Layout>

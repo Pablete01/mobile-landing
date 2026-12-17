@@ -21,7 +21,7 @@ const appInfo = {
         "viaticos peajes argentina"
     ],
     storeLinks: {
-        apple: "",
+        apple: "https://apps.apple.com/es/app/peajes-argentina/id6847441302",
         google: "https://play.google.com/store/apps/details?id=com.app.peajesargentina"
     }
 };
@@ -118,7 +118,10 @@ const structuredData = [
         "description": appInfo.description,
         "url": "https://www.elmatecompany.com/peajesargentina/",
         "image": "https://www.elmatecompany.com/assets/peajesargentina/iconoPeajesArgentina.png",
-        "downloadUrl": [appInfo.storeLinks.google],
+        "downloadUrl": [
+    appInfo.storeLinks.google,
+    appInfo.storeLinks.apple
+],
         "offers": {
             "@type": "Offer",
             "price": "0",
@@ -148,79 +151,113 @@ const structuredData = [
     keywords={appInfo.keywords}
     structuredData={structuredData}
 >
-    <!-- HERO SECTION -->
-    <section class="pt-28 pb-14 px-4 max-w-5xl mx-auto text-center">
-        <div class="inline-block mb-5">
+ <!-- HERO SECTION -->
+<section class="pt-28 pb-14 px-4 max-w-5xl mx-auto text-center">
+    <div class="inline-block mb-5">
+        <img
+            src={appInfo.logo}
+            alt="Peajes Argentina - Tarifas TelePASE y Control de Viajes"
+            width="112"
+            height="112"
+            class="w-28 h-28 mx-auto rounded-3xl shadow-xl border-2 border-[#75AADB]/40"
+        />
+    </div>
+
+    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#75AADB]/15 border border-[#75AADB]/45 text-[#0F2942] dark:text-[#75AADB] text-xs font-bold uppercase tracking-wider mb-4">
+        <span>🇦🇷 22 Corredores • 158 Estaciones • Android & iOS</span>
+    </div>
+
+    <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight text-gray-900 dark:text-white mb-5">
+        Peajes Argentina: <span class="text-[#5CA2D8]">Tarifas TelePASE y Control en Ruta</span>
+    </h1>
+
+    <p class="text-lg md:text-xl font-semibold text-gray-700 dark:text-gray-200 mb-4 max-w-3xl mx-auto">
+        {appInfo.tagline}
+    </p>
+
+    <p class="text-base md:text-lg text-gray-600 dark:text-gray-300 max-w-3xl mx-auto mb-8 leading-relaxed">
+        {appInfo.description}
+    </p>
+
+    <!-- DOWNLOAD BUTTONS - Badges oficiales -->
+    <div class="flex flex-col sm:flex-row gap-5 justify-center items-center max-w-2xl mx-auto mb-10">
+        <!-- Google Play (badge oficial) -->
+        <a
+            href={appInfo.storeLinks.google}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="hover:opacity-90 transition-opacity"
+            aria-label="Descargar Peajes Argentina en Google Play"
+        >
             <img
-                src={appInfo.logo}
-                alt="Peajes Argentina - Tarifas TelePASE y Control de Viajes"
-                width="112"
-                height="112"
-                class="w-28 h-28 mx-auto rounded-3xl shadow-xl border-2 border-[#75AADB]/40"
+                src="https://play.google.com/intl/es-419/badges/static/images/badges/es_badge_web_generic.png"
+                alt="Disponible en Google Play"
+                width="180"
+                height="70"
+                class="h-[70px] w-auto"
+                loading="lazy"
             />
-        </div>
+        </a>
 
-        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#75AADB]/15 border border-[#75AADB]/45 text-[#0F2942] dark:text-[#75AADB] text-xs font-bold uppercase tracking-wider mb-4">
-            <span>🇦🇷 22 Corredores • 158 Estaciones • Android & iOS</span>
-        </div>
-
-        <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight text-gray-900 dark:text-white mb-5">
-            Peajes Argentina: <span class="text-[#5CA2D8]">Tarifas TelePASE y Control en Ruta</span>
-        </h1>
-
-        <p class="text-lg md:text-xl font-semibold text-gray-700 dark:text-gray-200 mb-4 max-w-3xl mx-auto">
-            {appInfo.tagline}
-        </p>
-
-        <p class="text-base md:text-lg text-gray-600 dark:text-gray-300 max-w-3xl mx-auto mb-8 leading-relaxed">
-            {appInfo.description}
-        </p>
-
-        <!-- DOWNLOAD BUTTONS -->
-        <div class="flex flex-col sm:flex-row gap-4 justify-center items-center max-w-lg mx-auto mb-8">
-            <a
-                href={appInfo.storeLinks.google}
-                target="_blank"
-                rel="noopener noreferrer"
-                class="w-full sm:w-auto flex items-center justify-center gap-3 bg-[#75AADB] text-[#0F2942] hover:bg-[#5CA2D8] font-bold px-8 py-4 rounded-2xl shadow-lg hover:scale-105 transition-all"
-            >
-                <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24" aria-hidden="true">
-                    <path d="M3.609 1.814L13.792 12 3.61 22.186a1.99 1.99 0 0 1-1.61-1.954V3.768c0-.825.602-1.535 1.609-1.954zm11.605 11.605l2.458 2.458-12.06 6.953 9.602-9.411zm0-2.838L5.612 1.17 17.672 8.12l-2.458 2.461zm1.414 1.419l3.541 2.043c.96.554.96 1.458 0 2.012l-3.541 2.043-2.122-2.123 2.122-2.975z"/>
-                </svg>
-                <div class="text-left">
-                    <div class="text-xs uppercase font-semibold">Disponible en</div>
-                    <div class="text-sm font-extrabold">Google Play</div>
-                </div>
-            </a>
-
-            <div class="w-full sm:w-auto flex items-center justify-center gap-3 bg-[#0F2942] text-white/90 font-bold px-7 py-4 rounded-2xl border border-[#75AADB]/30">
-                <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24" aria-hidden="true">
-                    <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.37c.64-.78 1.08-1.86.96-2.95-1 .04-2.13.65-2.78 1.41-.58.67-.99 1.77-.87 2.83 1.12.09 2.05-.51 2.69-1.29z"/>
-                </svg>
-                <div class="text-left">
-                    <div class="text-xs uppercase font-medium text-[#75AADB]">iOS App Store</div>
-                    <div class="text-sm font-bold">Próximamente</div>
-                </div>
-            </div>
-        </div>
-
-        <!-- DESKTOP QR CODE -->
-        <div class="hidden md:inline-flex items-center justify-center gap-4 p-5 rounded-2xl bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 shadow-sm">
+        <!-- App Store (badge oficial de Apple) -->
+        <a
+            href={appInfo.storeLinks.apple}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="hover:opacity-90 transition-opacity"
+            aria-label="Descargar Peajes Argentina en App Store"
+        >
             <img
-                src={`https://api.qrserver.com/v1/create-qr-code/?size=160x160&data=${encodeURIComponent(appInfo.storeLinks.google)}`}
+                src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/es-es?size=250x83"
+                alt="Descargar en el App Store"
+                width="180"
+                height="60"
+                class="h-[60px] w-auto"
+                loading="lazy"
+            />
+        </a>
+    </div>
+
+    <!-- DESKTOP QR CODES -->
+    <div class="hidden md:flex items-center justify-center gap-8 p-6 rounded-2xl bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 shadow-sm">
+        <!-- QR Google Play -->
+        <div class="flex items-center gap-4">
+            <img
+                src={`https://api.qrserver.com/v1/create-qr-code/?size=140x140&data=${encodeURIComponent(appInfo.storeLinks.google)}`}
                 alt="Código QR para descargar Peajes Argentina en Google Play"
                 width="88"
                 height="88"
-                loading="lazy"
                 class="w-22 h-22 rounded-xl border border-gray-200 p-1 bg-white"
+                loading="lazy"
             />
             <div class="text-left">
                 <div class="text-xs font-bold uppercase text-[#5CA2D8]">Android</div>
-                <div class="text-sm font-extrabold text-gray-900 dark:text-white">Escaneá para Google Play</div>
-                <div class="text-xs text-gray-500 dark:text-gray-400">Descarga gratuita al instante</div>
+                <div class="text-sm font-extrabold text-gray-900 dark:text-white">Google Play</div>
+                <div class="text-xs text-gray-500 dark:text-gray-400">Escaneá para descargar</div>
             </div>
         </div>
-    </section>
+
+        <!-- Separador -->
+        <div class="w-px h-16 bg-gray-200 dark:bg-gray-700"></div>
+
+        <!-- QR App Store -->
+        <div class="flex items-center gap-4">
+            <img
+                src={`https://api.qrserver.com/v1/create-qr-code/?size=140x140&data=${encodeURIComponent(appInfo.storeLinks.apple)}`}
+                alt="Código QR para descargar Peajes Argentina en App Store"
+                width="88"
+                height="88"
+                class="w-22 h-22 rounded-xl border border-gray-200 p-1 bg-white"
+                loading="lazy"
+            />
+            <div class="text-left">
+                <div class="text-xs font-bold uppercase text-[#5CA2D8]">iOS</div>
+                <div class="text-sm font-extrabold text-gray-900 dark:text-white">App Store</div>
+                <div class="text-xs text-gray-500 dark:text-gray-400">Escaneá para descargar</div>
+            </div>
+        </div>
+    </div>
+</section>
 
     <!-- FEATURES GRID -->
     <section class="py-16 bg-gray-50 dark:bg-gray-900/50 border-y border-gray-200 dark:border-gray-800">

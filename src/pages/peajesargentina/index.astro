@@ -4,7 +4,7 @@ import Layout from "../../layouts/Layout.astro";
 const appInfo = {
     name: "Peajes Argentina - Tarifas TelePASE y Control de Viajes",
     tagline: "Consultá tarifas TelePASE y efectivo vigentes y registrá cada peaje automáticamente en ruta",
-    description: "Controlá lo que pagás de peaje en autopistas y rutas nacionales de toda la Argentina. Mapa interactivo con 22 corredores y 158 estaciones, detección automática por GPS (Free Flow y cabinas manuales), ventana flotante sobre Google Maps o Waze, calculadora de tarifas por categoría y conciliación mensual contra tu resumen de TelePASE.",
+    description: "Controlá lo que pagás de peaje en autopistas y rutas nacionales de toda la Argentina. Mapa interactivo con todos los corredores y estaciones vigentes del país, detección automática por GPS (Free Flow y cabinas manuales), ventana flotante sobre Google Maps o Waze, calculadora de tarifas por categoría y conciliación mensual contra tu resumen de TelePASE.",
     logo: "/assets/peajesargentina/iconoPeajesArgentina.png",
     keywords: [
         "peajes argentina",
@@ -29,7 +29,7 @@ const appInfo = {
 const features = [
     {
         icon: "🗺️",
-        title: "22 Corredores y 158 Estaciones Vigentes",
+        title: "Todos los Corredores y Estaciones Vigentes",
         description: "Mapa completo por provincia y corredor vial con precios actualizados de TelePASE TAG, TelePASE por patente (+50% AUSA), efectivo, horario pico y feriados."
     },
     {
@@ -104,7 +104,7 @@ const faqs = [
     },
     {
         question: "¿Qué incluye la versión gratuita y qué agrega PRO?",
-        answer: "Gratis tenés el mapa completo con los 22 corredores y 158 estaciones, detección GPS con ventana flotante, 1 vehículo e historial de los últimos 30 días. Peajes Argentina PRO es un pago único (sin suscripción) que desbloquea exportación PDF/CSV, conciliación bancaria, reclamos, historial ilimitado, vehículos ilimitados y estimador de corredores."
+        answer: "Gratis tenés el mapa completo con todos los corredores y estaciones vigentes, detección GPS con ventana flotante, 1 vehículo e historial de los últimos 30 días. Peajes Argentina PRO es un pago único (sin suscripción) que desbloquea exportación PDF/CSV, conciliación bancaria, reclamos, historial ilimitado, vehículos ilimitados y estimador de corredores."
     }
 ];
 
@@ -153,18 +153,18 @@ const structuredData = [
 >
  <!-- HERO SECTION -->
 <section class="pt-28 pb-14 px-4 max-w-5xl mx-auto text-center">
-    <div class="inline-block mb-5">
+    <div class="flex flex-col items-center gap-4 mb-5">
         <img
             src={appInfo.logo}
             alt="Peajes Argentina - Tarifas TelePASE y Control de Viajes"
             width="112"
             height="112"
-            class="w-28 h-28 mx-auto rounded-3xl shadow-xl border-2 border-[#75AADB]/40"
+            class="w-28 h-28 rounded-3xl shadow-xl border-2 border-[#75AADB]/40"
         />
-    </div>
 
-    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#75AADB]/15 border border-[#75AADB]/45 text-[#0F2942] dark:text-[#75AADB] text-xs font-bold uppercase tracking-wider mb-4">
-        <span>🇦🇷 22 Corredores • 158 Estaciones • Android & iOS</span>
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#75AADB]/15 border border-[#75AADB]/45 text-[#0F2942] dark:text-[#75AADB] text-xs font-bold uppercase tracking-wider">
+            <span>🇦🇷 Red Vial Argentina • Tarifas Vigentes • Android & iOS</span>
+        </div>
     </div>
 
     <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight text-gray-900 dark:text-white mb-5">

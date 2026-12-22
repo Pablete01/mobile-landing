@@ -134,6 +134,7 @@ export const misApps = [
 
 {
     id: "bibl-ia",
+    hidden: true,
     isFeatured: false,
     name: "Bibl-IA",
    description: "Asistente de lectura bíblica con Inteligencia Artificial Generativa.",
@@ -272,6 +273,7 @@ export const appsEnDesarrollo = [
 
   {
     id: "miniecu",
+    hidden: true,
     name: "Miniecu - CDI Digital Programable",
 description: `
       <p class="mb-4">Sistema de encendido programable (CDI) de alto rendimiento para motocicletas monocilíndricas de competición. Permite el ajuste milimétrico del avance de chispa y la monitorización de telemetría del motor en tiempo real desde un dispositivo móvil.</p>
@@ -297,6 +299,7 @@ description: `
 
   {
     id: "Matech",
+    hidden: true,
     name: "Matech",
     description: `
       <p class="mb-4">Mate inteligente e interactivo diseñado para perfeccionar la experiencia del ritual, integrando hardware a medida con una aplicación móvil.</p>

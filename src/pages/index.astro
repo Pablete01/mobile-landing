@@ -21,6 +21,8 @@ const siteConfig = {
 
 const title = "El Mate Company - Desarrollo de Aplicaciones Móviles";
 const pageDescription = "Portfolio de apps nativas desarrolladas por Pablo Cavallero.";
+const visibleApps = misApps.filter((app) => !app.hidden);
+const visibleAppsEnDesarrollo = appsEnDesarrollo.filter((app) => !app.hidden);
 ---
 
 <Layout title={title} description={pageDescription} appData={siteConfig}>
@@ -49,13 +51,15 @@ const pageDescription = "Portfolio de apps nativas desarrolladas por Pablo Caval
         <a href="#mis-apps" class="bg-black dark:bg-white text-white dark:text-black font-bold py-3 px-8 rounded-full hover:scale-105 transition-transform text-center">
             Ver aplicaciones
         </a>
-        <a href="#en-desarrollo" class="bg-transparent border-2 border-gray-300 dark:border-gray-700 text-gray-900 dark:text-white font-bold py-3 px-8 rounded-full hover:border-gray-900 dark:hover:border-white transition-all text-center">
-            Proyectos en desarrollo
-        </a>
+        {visibleAppsEnDesarrollo.length > 0 && (
+            <a href="#en-desarrollo" class="bg-transparent border-2 border-gray-300 dark:border-gray-700 text-gray-900 dark:text-white font-bold py-3 px-8 rounded-full hover:border-gray-900 dark:hover:border-white transition-all text-center">
+                Proyectos en desarrollo
+            </a>
+        )}
     </div>
 </section>
     <section id="mis-apps">
-      {misApps.map((app) => {
+      {visibleApps.map((app) => {
         const extraInfo = descriptions[app.id];
         
         return (
@@ -70,20 +74,22 @@ const pageDescription = "Portfolio de apps nativas desarrolladas por Pablo Caval
       })}
     </section>
 
-    <section id="en-desarrollo" class="py-20 mt-16 border-t border-gray-200 dark:border-gray-800">
-    <div class="text-center mb-12">
-        <h2 class="text-4xl font-bold mb-4 text-heading">En el laboratorio 🧪</h2>
-        <p class="text-lg text-gray-600 dark:text-gray-400">
-            Proyectos actuales en fase de diseño, desarrollo o versión Beta.
-        </p>
-    </div>
+    {visibleAppsEnDesarrollo.length > 0 && (
+        <section id="en-desarrollo" class="py-20 mt-16 border-t border-gray-200 dark:border-gray-800">
+        <div class="text-center mb-12">
+            <h2 class="text-4xl font-bold mb-4 text-heading">En el laboratorio 🧪</h2>
+            <p class="text-lg text-gray-600 dark:text-gray-400">
+                Proyectos actuales en fase de diseño, desarrollo o versión Beta.
+            </p>
+        </div>
 
-    <div class="max-w-6xl mx-auto px-4">
-        {appsEnDesarrollo.map((app) => (
-            <AppEnDesarrollo {...app} />
-        ))}
-    </div>
-</section>
+        <div class="max-w-6xl mx-auto px-4">
+            {visibleAppsEnDesarrollo.map((app) => (
+                <AppEnDesarrollo {...app} />
+            ))}
+        </div>
+    </section>
+    )}
 
    <section id="sobre-mi" class="py-20 mt-16 border-t dark:border-gray-800">
     <div class="max-w-4xl mx-auto flex flex-col md:flex-row items-center gap-12">

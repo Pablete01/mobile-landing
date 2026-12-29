@@ -34,7 +34,7 @@ export const misApps = [
       ipad: []
     },
     storeLinks: {
-      apple: "",
+      apple: "https://apps.apple.com/es/app/peajes-argentina/id6847441302",
       google: "https://play.google.com/store/apps/details?id=com.app.peajesargentina",
       web: "/peajesargentina"
     }

@@ -1,0 +1,104 @@
+---
+import Layout from "../../layouts/Layout.astro";
+
+const termsAppData = {
+    name: "Trivia Rutera - Términos y Condiciones",
+    description: "Términos y Condiciones de uso de la aplicación móvil Trivia Rutera desarrollada por El Mate Company.",
+    logo: "/assets/triviarutera/iconoTriviaRutera.png",
+    storeLinks: {
+        apple: "",
+        google: ""
+    }
+};
+---
+
+<Layout
+    title="Términos y Condiciones | Trivia Rutera"
+    description={termsAppData.description}
+    appData={termsAppData}
+    lang="es-AR"
+>
+    <div class="max-w-4xl mx-auto px-4 py-20 mt-16">
+        <div class="flex items-center gap-4 mb-6">
+            <img
+                src="/assets/triviarutera/iconoTriviaRutera.png"
+                alt="Ícono de Trivia Rutera"
+                class="w-16 h-16 rounded-2xl shadow-md border border-[#1B7A43]/40"
+            />
+            <div>
+                <span class="text-xs font-bold uppercase tracking-wider text-[#1B7A43] dark:text-[#4ADE80]">El Mate Company</span>
+                <h1 class="text-3xl md:text-5xl font-black tracking-tight text-gray-900 dark:text-white">
+                    Términos y Condiciones
+                </h1>
+            </div>
+        </div>
+
+        <p class="text-sm text-gray-500 dark:text-gray-400 mb-8 font-semibold">
+            Última actualización: Diciembre 2026 • Vigente desde: Diciembre 2026
+        </p>
+
+        <div class="text-base md:text-lg text-gray-600 dark:text-gray-300 leading-relaxed space-y-6">
+            <p>
+                Al descargar, instalar o utilizar la aplicación móvil <strong>Trivia Rutera</strong> (la "App"), aceptás estos Términos y Condiciones de Uso ("Términos"). La App es desarrollada y operada por Pablo Cavallero bajo el nombre comercial <strong>El Mate Company</strong>. Si no estás de acuerdo con estos Términos, por favor no utilices la App.
+            </p>
+
+            <h2 class="text-2xl font-bold text-gray-900 dark:text-white mt-10 mb-4">1. Descripción de la App</h2>
+            <p>
+                Trivia Rutera es un juego de entretenimiento y cultura general sobre toponimia argentina (el origen del nombre de localidades, pueblos, ciudades y barrios de Argentina). Detecta las localidades cercanas mediante la ubicación GPS del dispositivo durante un viaje y permite jugar de forma individual o grupal sin conexión a internet una vez descargados los paquetes de provincias.
+            </p>
+
+            <h2 class="text-2xl font-bold text-gray-900 dark:text-white mt-10 mb-4">2. Seguridad vial y uso responsable en ruta</h2>
+            <div class="bg-amber-50 dark:bg-amber-950/30 border border-amber-200 dark:border-amber-800 p-5 rounded-xl">
+                <p class="text-amber-900 dark:text-amber-200 font-semibold mb-2">Aviso importante de seguridad:</p>
+                <p class="text-amber-800 dark:text-amber-300 text-sm md:text-base">
+                    <strong>El conductor NUNCA debe manipular ni mirar la pantalla del teléfono celular mientras conduce un vehículo.</strong> Trivia Rutera está diseñada exclusivamente para ser operada por el copiloto o los acompañantes. Respetá siempre la Ley Nacional de Tránsito N.º 24.449 y las normativas viales vigentes en cada jurisdicción.
+                </p>
+            </div>
+
+            <h2 class="text-2xl font-bold text-gray-900 dark:text-white mt-10 mb-4">3. Plan Gratis y Trivia Rutera Pro (Pago Único)</h2>
+            <div class="bg-emerald-50 dark:bg-emerald-950/30 border border-emerald-200 dark:border-emerald-800 p-6 rounded-2xl space-y-3">
+                <p class="font-bold text-emerald-900 dark:text-emerald-200 text-lg">Modalidad Freemium transparente:</p>
+                <ul class="list-disc pl-6 space-y-2 text-emerald-950 dark:text-emerald-300 text-sm md:text-base">
+                    <li><strong>Plan Gratis:</strong> permite descargar gratis tu provincia inicial, descubrir hasta 20 localidades iniciales y 3 localidades nuevas por día (con renovación diaria), y jugar partidas con hasta 2 participantes en Modo Carteles.</li>
+                    <li><strong>Trivia Rutera Pro (Pago único vitalicio):</strong> mediante un único pago no recurrente (sin suscripción mensual ni anual), desbloqueás localidades ilimitadas en las 24 jurisdicciones disponibles, participantes ilimitados por viaje, el Modo Automático con cuenta regresiva configurable (5 a 60 segundos) y futuras actualizaciones del catálogo.</li>
+                    <li><strong>Procesamiento y reembolsos:</strong> los pagos se procesan de forma segura a través de Google Play Store o Apple App Store y se validan mediante RevenueCat. El Mate Company no almacena datos de tarjetas ni procesa pagos por fuera de las tiendas oficiales. Las solicitudes de reembolso se rigen por las políticas de Google Play o Apple App Store.</li>
+                    <li><strong>Restauración de compra:</strong> podés restaurar tu acceso Pro en dispositivos compatibles vinculados a la misma cuenta de Google Play o Apple ID desde el botón "Restaurar" en Ajustes.</li>
+                </ul>
+            </div>
+
+            <h2 class="text-2xl font-bold text-gray-900 dark:text-white mt-10 mb-4">4. Contenido informativo y disponibilidad</h2>
+            <p>
+                Las preguntas, reseñas y coordenadas geográficas de Trivia Rutera tienen fines lúdicos e informativos (basadas en nomenclatura GeoRef/INDEC y fuentes históricas/toponímicas). Aunque curamos y actualizamos el catálogo continuamente, El Mate Company no garantiza la ausencia total de imprecisiones históricas, geográficas o variaciones de señal GPS en determinadas zonas.
+            </p>
+
+            <h2 class="text-2xl font-bold text-gray-900 dark:text-white mt-10 mb-4">5. Almacenamiento local y pérdida de datos</h2>
+            <p>
+                Tu Pasaporte Rutero, rachas, perfiles de jugadores e historial de viajes se guardan exclusivamente en la memoria local de tu teléfono. El Mate Company no se responsabiliza por la pérdida de progreso ocasionada por desinstalación de la App, reinicio de localidades desde Ajustes, cambio, robo o daño del dispositivo.
+            </p>
+
+            <h2 class="text-2xl font-bold text-gray-900 dark:text-white mt-10 mb-4">6. Uso adecuado y propiedad intelectual</h2>
+            <p>
+                Todo el código fuente, diseño visual, ilustraciones, textos curados de preguntas y explicaciones, base de paquetes y marca de <strong>Trivia Rutera</strong> son propiedad intelectual de El Mate Company. Queda prohibido copiar, redistribuir comercialmente la base de preguntas, realizar ingeniería inversa o intentar eludir los mecanismos de validación de licencia Pro.
+            </p>
+
+            <h2 class="text-2xl font-bold text-gray-900 dark:text-white mt-10 mb-4">7. Modificaciones y ley aplicable</h2>
+            <p>
+                El Mate Company puede actualizar estos Términos o introducir mejoras en la App y su catálogo en cualquier momento. Estos Términos se rigen e interpretan conforme a las leyes de la República Argentina.
+            </p>
+
+            <h2 class="text-2xl font-bold text-gray-900 dark:text-white mt-10 mb-4">8. Contacto</h2>
+            <p>
+                Por consultas, sugerencias o reportes sobre contenidos o estos Términos y Condiciones, podés escribirnos a:
+            </p>
+            <div class="bg-gray-50 dark:bg-gray-800/50 p-6 rounded-2xl border border-gray-200 dark:border-gray-700">
+                <p class="font-bold text-gray-900 dark:text-white">El Mate Company</p>
+                <p class="text-[#1B7A43] dark:text-[#4ADE80] font-semibold">
+                    <a href="mailto:elmatecompany@gmail.com" class="hover:underline">elmatecompany@gmail.com</a>
+                </p>
+                <p class="text-gray-500 dark:text-gray-400 text-sm mt-1">
+                    Sitio web: <a href="https://www.elmatecompany.com/triviarutera" class="underline">www.elmatecompany.com/triviarutera</a>
+                </p>
+            </div>
+        </div>
+    </div>
+</Layout>

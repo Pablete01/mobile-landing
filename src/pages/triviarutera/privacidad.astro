@@ -1,0 +1,111 @@
+---
+import Layout from "../../layouts/Layout.astro";
+
+const privacyAppData = {
+    name: "Trivia Rutera - Política de Privacidad",
+    description: "Política de Privacidad de la aplicación móvil Trivia Rutera desarrollada por El Mate Company.",
+    logo: "/assets/triviarutera/iconoTriviaRutera.png",
+    storeLinks: {
+        apple: "",
+        google: ""
+    }
+};
+---
+
+<Layout
+    title="Política de Privacidad | Trivia Rutera"
+    description={privacyAppData.description}
+    appData={privacyAppData}
+    lang="es-AR"
+>
+    <div class="max-w-4xl mx-auto px-4 py-20 mt-16">
+        <div class="flex items-center gap-4 mb-6">
+            <img
+                src="/assets/triviarutera/iconoTriviaRutera.png"
+                alt="Ícono de Trivia Rutera"
+                class="w-16 h-16 rounded-2xl shadow-md border border-[#1B7A43]/40"
+            />
+            <div>
+                <span class="text-xs font-bold uppercase tracking-wider text-[#1B7A43] dark:text-[#4ADE80]">El Mate Company</span>
+                <h1 class="text-3xl md:text-5xl font-black tracking-tight text-gray-900 dark:text-white">
+                    Política de Privacidad
+                </h1>
+            </div>
+        </div>
+
+        <p class="text-sm text-gray-500 dark:text-gray-400 mb-8 font-semibold">
+            Última actualización: Diciembre 2026 • Vigente desde: Diciembre 2026
+        </p>
+
+        <div class="text-base md:text-lg text-gray-600 dark:text-gray-300 leading-relaxed space-y-6">
+            <p>
+                Esta Política de Privacidad explica cómo la aplicación móvil <strong>Trivia Rutera</strong> (la "App"), desarrollada y operada por Pablo Cavallero bajo el nombre comercial <strong>El Mate Company</strong> ("nosotros" o "nuestro"), trata tu información cuando jugás.
+            </p>
+
+            <h2 class="text-2xl font-bold text-gray-900 dark:text-white mt-10 mb-4">1. Sin cuentas, sin registro y 100 % offline</h2>
+            <p>
+                Trivia Rutera está diseñada para funcionar de forma anónima y sin conexión durante el viaje. No solicita crear cuenta, iniciar sesión ni ingresar correo electrónico, teléfono o datos identificatorios.
+            </p>
+            <p>
+                Toda la información que generás dentro de la App —perfiles locales de jugadores (por ejemplo, el nombre opcional que elijas), sellos del <strong>Pasaporte Rutero</strong>, rachas, historial de viajes, paquetes de provincias descargados y preferencias del radar o tema— se guarda <strong>únicamente de forma local en tu dispositivo</strong> mediante una base de datos interna (Room/SQLite). El Mate Company no sube ni almacena tu historial de viajes ni tus perfiles en servidores propios.
+            </p>
+
+            <h2 class="text-2xl font-bold text-gray-900 dark:text-white mt-10 mb-4">2. Permiso de ubicación GPS (solo en primer plano)</h2>
+            <p>
+                Para detectar los pueblos cercanos mientras viajás en ruta, la App solicita permiso de ubicación únicamente <strong>mientras está en uso (primer plano / "When In Use")</strong>. Este permiso se utiliza exclusivamente dentro del teléfono para:
+            </p>
+            <ul class="list-disc pl-6 space-y-2">
+                <li>Detectar en qué provincia te encontrás utilizando polígonos offline incluidos en la App.</li>
+                <li>Calcular la distancia, velocidad de avance (&ge; 15 km/h) y rumbo relativo respecto de las localidades cercanas para mostrar sus carteles en pantalla.</li>
+                <li>Calcular los kilómetros recorridos durante una partida activa y mostrarlos en tu resumen de viaje local.</li>
+            </ul>
+            <p class="text-sm text-gray-500 dark:text-gray-400 italic">
+                Trivia Rutera no solicita rastreo permanente en segundo plano cuando la App está cerrada, ni envía tus coordenadas GPS o tu recorrido a servidores externos ni a terceros.
+            </p>
+
+            <h2 class="text-2xl font-bold text-gray-900 dark:text-white mt-10 mb-4">3. Descarga de paquetes de provincias y servicios de terceros</h2>
+            <p>
+                La App no muestra publicidad de terceros. Únicamente utiliza conexión a internet cuando descargás o actualizás packs de provincias o cuando gestionás la compra opcional de <em>Trivia Rutera Pro</em>:
+            </p>
+            <ul class="list-disc pl-6 space-y-2">
+                <li><strong>Cloud Firestore (Google Firebase):</strong> utilizado de forma puntual para descargar los catálogos públicos de localidades y preguntas por provincia cuando elegís bajar o actualizar el mapa desde la App.</li>
+                <li><strong>Google Play Store / Apple App Store y RevenueCat:</strong> utilizados para procesar y validar de forma segura la compra única de <em>Trivia Rutera Pro</em> y restaurar compras previas mediante un identificador anónimo de compra. La App nunca accede ni almacena los datos de tu tarjeta o medio de pago.</li>
+            </ul>
+
+            <h2 class="text-2xl font-bold text-gray-900 dark:text-white mt-10 mb-4">4. Control, reinicio y eliminación de datos</h2>
+            <p>
+                Tenés control total sobre los datos guardados en tu teléfono:
+            </p>
+            <ul class="list-disc pl-6 space-y-2">
+                <li>Podés editar o eliminar perfiles de jugadores en cualquier momento desde la sección de Ajustes.</li>
+                <li>Podés usar la opción <strong>"Reiniciar localidades jugadas"</strong> en Ajustes para borrar los sellos del Pasaporte, las rachas y la bitácora de viajes.</li>
+                <li>Podés revocar el permiso de ubicación en cualquier momento desde los ajustes del sistema de tu teléfono.</li>
+                <li>Al desinstalar la aplicación, toda la base de datos local se elimina de forma permanente del dispositivo.</li>
+            </ul>
+
+            <h2 class="text-2xl font-bold text-gray-900 dark:text-white mt-10 mb-4">5. Privacidad de menores</h2>
+            <p>
+                Trivia Rutera es un juego apto para público general y viajes familiares. Como no recopila cuentas ni información personal identificable, no recopilamos ni almacenamos conscientemente datos personales de menores de 13 años (o la edad mínima aplicable en tu jurisdicción).
+            </p>
+
+            <h2 class="text-2xl font-bold text-gray-900 dark:text-white mt-10 mb-4">6. Cambios en esta política</h2>
+            <p>
+                Podemos actualizar esta Política de Privacidad para reflejar mejoras de la aplicación o requisitos legales y de las tiendas de aplicaciones. Publicaremos cualquier actualización en esta misma página junto con su fecha de vigencia.
+            </p>
+
+            <h2 class="text-2xl font-bold text-gray-900 dark:text-white mt-10 mb-4">7. Contacto</h2>
+            <p>
+                Si tenés dudas o consultas sobre esta Política de Privacidad o sobre el funcionamiento de Trivia Rutera, podés escribirnos a:
+            </p>
+            <div class="bg-gray-50 dark:bg-gray-800/50 p-6 rounded-2xl border border-gray-200 dark:border-gray-700">
+                <p class="font-bold text-gray-900 dark:text-white">El Mate Company</p>
+                <p class="text-[#1B7A43] dark:text-[#4ADE80] font-semibold">
+                    <a href="mailto:elmatecompany@gmail.com" class="hover:underline">elmatecompany@gmail.com</a>
+                </p>
+                <p class="text-gray-500 dark:text-gray-400 text-sm mt-1">
+                    Sitio web: <a href="https://www.elmatecompany.com/triviarutera" class="underline">www.elmatecompany.com/triviarutera</a>
+                </p>
+            </div>
+        </div>
+    </div>
+</Layout>

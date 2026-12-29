@@ -40,6 +40,29 @@ export const misApps = [
     }
   },
 
+  {
+    id: "trivia-rutera",
+    isFeatured: false,
+    name: "Trivia Rutera",
+    description: "Juego de trivia offline sobre el origen de los nombres de más de 3.200 pueblos y ciudades de Argentina mientras viajás en ruta.",
+    fullDescription: "",
+    logo: "/assets/triviarutera/iconoTriviaRutera.png",
+    rating: { score: 5.0, count: 1 },
+    downloads: "Nuevo",
+    version: "1.0.0",
+    releaseDate: "Diciembre 2026",
+    technologies: ["Kotlin Multiplatform", "Compose Multiplatform", "SwiftUI", "Room", "Koin", "Ktor", "RevenueCat", "Firebase"],
+    screenshots: {
+      iphone: [],
+      ipad: []
+    },
+    storeLinks: {
+      apple: "",
+      google: "",
+      web: "/triviarutera"
+    }
+  },
+
 
     {
     id: "donde-repostar",

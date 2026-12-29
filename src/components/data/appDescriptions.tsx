@@ -38,6 +38,23 @@ export const descriptions = {
     </ul>
   `,
 
+"trivia-rutera": `
+    <p class="mb-4">Juego de trivia rutero 100% offline sobre toponimia argentina para copilotos y acompañantes: a medida que avanzás por la ruta, aparecen carteles con los pueblos cercanos para adivinar por qué se llaman así.</p>
+    
+    <h4 class="text-sm font-bold text-blue-500 dark:text-blue-400 mb-2 mt-4 uppercase tracking-wider">Proyecto y Producto</h4>
+    <ul class="list-disc pl-5 space-y-1.5 mb-4 marker:text-blue-500">
+      <li>Catálogo curado con <strong>3.218 localidades en las 24 jurisdicciones de Argentina</strong> (23 provincias + CABA) basado en IDs oficiales de GeoRef/INDEC.</li>
+      <li>Escena <em>Camino Caricatura</em> sin mapas pesados ni consumo de datos, con modo individual, modo grupal en una sola pantalla y <strong>Pasaporte Rutero</strong> por viajero.</li>
+      <li>Modelo Freemium mediante <strong>RevenueCat</strong> (20 pueblos iniciales + 3 por día gratis, o pase PRO vitalicio de pago único para pueblos, provincias, jugadores ilimitados y Modo Automático).</li>
+    </ul>
+    
+    <h4 class="text-sm font-bold text-blue-500 dark:text-blue-400 mb-2 mt-4 uppercase tracking-wider">Desafío Técnico</h4>
+    <ul class="list-disc pl-5 space-y-1.5 marker:text-blue-500">
+      <li>Clean Architecture multi-módulo en <strong>Kotlin Multiplatform + Compose Multiplatform</strong> con núcleo espacial puro (Haversine, rumbo relativo, <em>point-in-polygon</em> offline, radar adaptativo 20–120 km e histéresis de salida).</li>
+      <li>Persistencia local con <strong>Room KMP</strong>, descarga desacoplada de packs provinciales desde Cloud Firestore vía <strong>Ktor</strong> e inyección de dependencias con <strong>Koin</strong>.</li>
+    </ul>
+  `,
+
 "uk-fuels": `
     <p class="mb-4">Herramienta móvil enfocada en el mercado del Reino Unido, diseñada para optimizar el gasto de combustible (gasolina y diésel) mediante un mapa interactivo en tiempo real. Funciona de manera <strong>100% anónima y privada</strong>, garantizando la privacidad del usuario al no requerir creación de cuenta ni recolección de datos personales.</p>
     

@@ -1,0 +1,325 @@
+---
+import Layout from "../../layouts/Layout.astro";
+
+const appInfo = {
+    name: "Trivia Rutera - Juego de Toponimia Argentina en Ruta",
+    tagline: "Descubrí el origen del nombre de cada pueblo mientras viajás por Argentina",
+    description: "Juego de trivia rutero 100 % offline para copilotos y acompañantes. A medida que avanzás por la ruta, el GPS detecta los pueblos cercanos en un camino animado sin mapas pesados: elegí entre 3 opciones, sumá a todo el auto y sellá tu Pasaporte Rutero a lo largo de las 24 jurisdicciones del país.",
+    logo: "/assets/triviarutera/iconoTriviaRutera.png",
+    keywords: [
+        "trivia rutera",
+        "juego de viaje en auto argentina",
+        "origen nombres pueblos argentina",
+        "toponimia argentina juego",
+        "trivia sin internet ruta",
+        "juegos para viajes largos en auto",
+        "pasaporte rutero",
+        "pueblos y ciudades de argentina",
+        "trivia familiar viaje",
+        "juego gps offline"
+    ],
+    storeLinks: {
+        apple: "",
+        google: ""
+    }
+};
+
+const features = [
+    {
+        icon: "🪧",
+        title: "Camino Caricatura 100 % Offline",
+        description: "Escena rutera liviana sin descargar mapas ni gastar datos móviles. Descargás tus provincias una vez y jugás en cualquier ruta del país, incluso sin señal."
+    },
+    {
+        icon: "📡",
+        title: "Radar Inteligente por GPS",
+        description: "Al superar 15 km/h aparecen carteles verdes con los pueblos cercanos. Elegí alcance adaptativo (20 a 120 km según densidad) o fijo de 15, 35 o 70 km."
+    },
+    {
+        icon: "👨‍👩‍👧‍👦",
+        title: "Modo Solitario o Todo el Auto",
+        description: "Jugá en 1 toque o sumá varios participantes en la misma pantalla: el copiloto marca la opción de cada viajero y revelan juntos la historia real."
+    },
+    {
+        icon: "🛂",
+        title: "Pasaporte Rutero y Bitácora",
+        description: "Cada jugador tiene su propio Pasaporte con porcentaje de avance por provincia, rachas, pueblos acertados o fallados y ficha para releer cada historia."
+    },
+    {
+        icon: "⚡",
+        title: "Modo Carteles o Automático",
+        description: "Tocá vos el cartel verde antes de pasar el pueblo, o activá el Modo Automático (Pro) con cuenta regresiva de 5 a 60 segundos para que las preguntas salten solas."
+    },
+    {
+        icon: "🛣️",
+        title: "Sin Estrés ni Temporizadores",
+        description: "Sin vidas ni apuros. Si dejás pasar un pueblo sin abrir la pregunta, no perdés tu racha: queda pendiente para volver a aparecer en otro viaje."
+    }
+];
+
+const howToPlay = [
+    {
+        step: "1",
+        title: "Salí a la ruta",
+        description: "Elegí tu provincia, iniciá el juego y cuando el vehículo supera los 15 km/h se habilitan los carteles de los pueblos que están cerca."
+    },
+    {
+        step: "2",
+        title: "Tocá un cartel antes de pasarlo",
+        description: "Se muestran 3 posibles orígenes del nombre del pueblo o ciudad. Si viajan varios, cada participante elige su respuesta antes de revelar."
+    },
+    {
+        step: "3",
+        title: "Sellá tu Pasaporte Rutero",
+        description: "Leé «La posta del nombre» con la historia real de la localidad, sumá a tu racha y completá el porcentaje de cada provincia que recorrés."
+    }
+];
+
+const plans = [
+    {
+        name: "Plan Gratis",
+        badge: "Para empezar a jugar",
+        items: [
+            "Descargá tu provincia inicial gratis para jugar offline",
+            "20 pueblos gratis iniciales + 3 pueblos nuevos por día",
+            "Hasta 2 jugadores en la misma partida",
+            "Modo Carteles (selección manual en ruta)",
+            "Pasaporte Rutero e historial completo de viajes"
+        ]
+    },
+    {
+        name: "Trivia Rutera Pro",
+        badge: "Pago único • Sin suscripción",
+        items: [
+            "Pueblos ilimitados en las 24 jurisdicciones (3.218 localidades)",
+            "Jugadores ilimitados en cada viaje en familia o con amigos",
+            "Modo Automático con cuenta regresiva configurable (5 a 60 s)",
+            "Actualizaciones futuras del catálogo de toponimia incluidas",
+            "Acceso vitalicio con un único pago (Google Play / App Store)"
+        ]
+    }
+];
+
+const regions = [
+    "Ciudad Autónoma de Buenos Aires", "Buenos Aires", "Córdoba", "Santa Fe",
+    "Mendoza", "Neuquén", "Río Negro", "Chubut", "Santa Cruz", "Tierra del Fuego",
+    "Entre Ríos", "Corrientes", "Misiones", "Salta", "Jujuy", "Tucumán",
+    "San Juan", "San Luis", "La Rioja", "Catamarca", "Santiago del Estero",
+    "Chaco", "Formosa", "La Pampa"
+];
+
+const faqs = [
+    {
+        question: "¿Necesito internet para jugar en la ruta?",
+        answer: "No. Solo necesitás conexión la primera vez para descargar los packs de las provincias que vas a recorrer. Una vez descargados, toda la base de preguntas, el radar GPS y la detección de provincia funcionan 100 % offline."
+    },
+    {
+        question: "¿Cuántos pueblos y provincias incluye?",
+        answer: "El catálogo completo cubre las 24 jurisdicciones de Argentina (23 provincias + CABA) con 3.218 localidades y barrios curados con coordenadas oficiales GeoRef/INDEC y explicación del origen de cada nombre."
+    },
+    {
+        question: "¿Es seguro usar Trivia Rutera en el auto?",
+        answer: "Sí, porque está pensada para el copiloto y los pasajeros. Quien conduce nunca debe manipular el teléfono al manejar; si quieren evitar toques frecuentes, pueden usar el Modo Automático (Pro) o que responda el acompañante."
+    },
+    {
+        question: "¿Qué pasa si me paso de largo un pueblo sin responder?",
+        answer: "Si el pueblo sale del radio del radar sin que hayas abierto la pregunta, simplemente desaparece en ese viaje. No corta tu racha y vuelve a aparecer como pendiente en un próximo viaje."
+    },
+    {
+        question: "¿Trivia Rutera Pro es una suscripción mensual?",
+        answer: "No. Trivia Rutera Pro es un único pago vitalicio, sin suscripciones ni cargos recurrentes. Desbloquea pueblos ilimitados en las 24 provincias, jugadores ilimitados y Modo Automático."
+    }
+];
+
+const structuredData = [
+    {
+        "@context": "https://schema.org",
+        "@type": "MobileApplication",
+        "name": "Trivia Rutera",
+        "operatingSystem": "Android, iOS",
+        "applicationCategory": "GameApplication",
+        "description": appInfo.description,
+        "url": "https://www.elmatecompany.com/triviarutera/",
+        "image": "https://www.elmatecompany.com/assets/triviarutera/iconoTriviaRutera.png",
+        "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "ARS"
+        }
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": faqs.map((faq) => ({
+            "@type": "Question",
+            "name": faq.question,
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": faq.answer
+            }
+        }))
+    }
+];
+---
+
+<Layout
+    title="Trivia Rutera | Juego Offline de Toponimia Argentina en Ruta"
+    description={appInfo.description}
+    appData={appInfo}
+    lang="es-AR"
+    keywords={appInfo.keywords}
+    structuredData={structuredData}
+>
+    <!-- HERO SECTION -->
+    <section class="pt-28 pb-14 px-4 max-w-5xl mx-auto text-center">
+        <div class="inline-block mb-5">
+            <img
+                src={appInfo.logo}
+                alt="Trivia Rutera - Juego de toponimia argentina"
+                width="112"
+                height="112"
+                class="w-28 h-28 mx-auto rounded-3xl shadow-xl border-2 border-[#1B7A43]/40"
+            />
+        </div>
+
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#1B7A43]/15 border border-[#1B7A43]/40 text-[#145C32] dark:text-[#7CD98B] text-xs font-bold uppercase tracking-wider mb-4">
+            <span>🛣️ 24 Jurisdicciones • 3.218 Localidades • 100 % Offline</span>
+        </div>
+
+        <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight text-gray-900 dark:text-white mb-5">
+            Trivia Rutera: <span class="text-[#1B7A43] dark:text-[#4ADE80]">¿Por Qué Se Llama Así Cada Pueblo?</span>
+        </h1>
+
+        <p class="text-lg md:text-xl font-semibold text-gray-700 dark:text-gray-200 mb-4 max-w-3xl mx-auto">
+            {appInfo.tagline}
+        </p>
+
+        <p class="text-base md:text-lg text-gray-600 dark:text-gray-300 max-w-3xl mx-auto mb-8 leading-relaxed">
+            {appInfo.description}
+        </p>
+
+        <!-- ESTADO DE PUBLICACIÓN -->
+        <div class="inline-flex flex-wrap items-center justify-center gap-3 px-6 py-3.5 rounded-2xl bg-[#FFFDF7] dark:bg-gray-900 border border-[#1B7A43]/35 shadow-sm mb-4">
+            <span class="inline-block w-2.5 h-2.5 rounded-full bg-[#FBBF24]"></span>
+            <span class="text-sm font-bold text-gray-800 dark:text-gray-100">
+                Android & iOS (Kotlin Multiplatform) • Próximamente en Google Play y App Store
+            </span>
+        </div>
+    </section>
+
+    <!-- COMO SE JUEGA -->
+    <section class="py-12 px-4 max-w-5xl mx-auto">
+        <div class="bg-[#1B7A43] text-white rounded-3xl p-7 md:p-10 shadow-lg border border-[#145C32]">
+            <h2 class="text-2xl md:text-3xl font-extrabold text-center mb-2">
+                ¿Cómo se juega en la ruta?
+            </h2>
+            <p class="text-sm md:text-base text-white/85 text-center max-w-2xl mx-auto mb-8">
+                Pensada para el copiloto y los acompañantes: sin mapas pesados, sin publicidad y sin necesidad de señal móvil.
+            </p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+                {howToPlay.map((item) => (
+                    <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-5 border border-white/20">
+                        <div class="w-9 h-9 rounded-full bg-[#FBBF24] text-[#1E293B] font-black flex items-center justify-center mb-3 text-base">
+                            {item.step}
+                        </div>
+                        <h3 class="text-lg font-bold mb-1.5">{item.title}</h3>
+                        <p class="text-sm text-white/90 leading-relaxed">{item.description}</p>
+                    </div>
+                ))}
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURES GRID -->
+    <section class="py-16 bg-gray-50 dark:bg-gray-900/50 border-y border-gray-200 dark:border-gray-800">
+        <div class="max-w-5xl mx-auto px-4">
+            <h2 class="text-3xl font-extrabold text-center text-gray-900 dark:text-white mb-4">
+                Todo Pensado para Viajar Jugando
+            </h2>
+            <p class="text-center text-gray-600 dark:text-gray-300 max-w-2xl mx-auto mb-12">
+                Un juego rutero diseñado desde cero con estética de cartel caminero, modo claro diurno y modo oscuro nocturno.
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                {features.map((feature) => (
+                    <div class="bg-white dark:bg-gray-800 p-6 rounded-2xl border border-gray-200/80 dark:border-gray-700 shadow-sm hover:shadow-md transition-shadow">
+                        <div class="text-4xl mb-4">{feature.icon}</div>
+                        <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-2">{feature.title}</h3>
+                        <p class="text-sm text-gray-600 dark:text-gray-300 leading-relaxed">{feature.description}</p>
+                    </div>
+                ))}
+            </div>
+        </div>
+    </section>
+
+    <!-- PLANES Y COBERTURA -->
+    <section class="py-16 px-4 max-w-5xl mx-auto space-y-10">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            {plans.map((plan, index) => (
+                <div class={`p-7 rounded-3xl border shadow-sm ${index === 1 ? "bg-[#1B7A43]/5 dark:bg-[#1B7A43]/15 border-[#1B7A43]/40" : "bg-white dark:bg-gray-900 border-gray-200 dark:border-gray-800"}`}>
+                    <div class="flex items-center justify-between gap-2 mb-4">
+                        <h2 class="text-2xl font-extrabold text-gray-900 dark:text-white">{plan.name}</h2>
+                        <span class={`text-xs font-extrabold px-3 py-1 rounded-full ${index === 1 ? "bg-[#FBBF24] text-[#1E293B]" : "bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300"}`}>
+                            {plan.badge}
+                        </span>
+                    </div>
+                    <ul class="space-y-2.5 text-sm text-gray-600 dark:text-gray-300">
+                        {plan.items.map((item) => (
+                            <li class="flex items-start gap-2.5">
+                                <span class="text-[#1B7A43] dark:text-[#4ADE80] font-bold">✓</span>
+                                <span>{item}</span>
+                            </li>
+                        ))}
+                    </ul>
+                </div>
+            ))}
+        </div>
+
+        <div class="bg-white dark:bg-gray-900 p-7 md:p-10 rounded-3xl border border-gray-200 dark:border-gray-800 shadow-sm">
+            <h2 class="text-2xl md:text-3xl font-extrabold text-gray-900 dark:text-white mb-3 text-center">
+                Cobertura Nacional: 24 Jurisdicciones
+            </h2>
+            <p class="text-sm md:text-base text-gray-600 dark:text-gray-300 text-center max-w-3xl mx-auto mb-6">
+                Descargá la provincia que vas a recorrer (organizadas por Región Pampeana, Centro, Cuyo, NOA, NEA y Patagonia) y llevate sus localidades en tu teléfono sin depender de la señal:
+            </p>
+            <div class="flex flex-wrap justify-center gap-2">
+                {regions.map((province) => (
+                    <span class="px-3 py-1 rounded-full text-xs font-semibold bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300 border border-gray-200/60 dark:border-gray-700">
+                        {province}
+                    </span>
+                ))}
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ SECTION -->
+    <section class="py-14 px-4 max-w-4xl mx-auto">
+        <h2 class="text-3xl font-extrabold text-center text-gray-900 dark:text-white mb-10">
+            Preguntas Frecuentes sobre Trivia Rutera
+        </h2>
+        <div class="space-y-4">
+            {faqs.map((faq) => (
+                <div class="bg-white dark:bg-gray-900 p-6 rounded-2xl border border-gray-200 dark:border-gray-800 shadow-sm">
+                    <h3 class="text-lg font-bold text-gray-900 dark:text-white mb-2">{faq.question}</h3>
+                    <p class="text-sm text-gray-600 dark:text-gray-300 leading-relaxed">{faq.answer}</p>
+                </div>
+            ))}
+        </div>
+    </section>
+
+    <!-- FOOTER BAR -->
+    <section class="py-12 max-w-3xl mx-auto text-center px-4">
+        <p class="text-sm text-gray-500 dark:text-gray-400 mb-4">
+            Desarrollado por <strong>El Mate Company</strong> • <a href="/" class="hover:underline">Ver todas las aplicaciones</a>
+        </p>
+        <div class="flex justify-center gap-6 text-sm font-semibold">
+            <a href="/triviarutera/terminos" class="text-[#1B7A43] dark:text-[#4ADE80] hover:underline">
+                Términos y Condiciones
+            </a>
+            <span class="text-gray-300 dark:text-gray-600">•</span>
+            <a href="/triviarutera/privacidad" class="text-[#1B7A43] dark:text-[#4ADE80] hover:underline">
+                Política de Privacidad
+            </a>
+        </div>
+    </section>
+</Layout>

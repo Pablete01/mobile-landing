@@ -57,8 +57,8 @@ export const misApps = [
       ipad: []
     },
     storeLinks: {
-      apple: "",
-      google: "",
+      apple: "https://apps.apple.com/app/id6854282817",
+      google: "https://play.google.com/store/apps/details?id=com.app.triviarutera",
       web: "/triviarutera"
     }
   },

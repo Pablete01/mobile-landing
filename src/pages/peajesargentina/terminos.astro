@@ -1,0 +1,111 @@
+---
+import Layout from "../../layouts/Layout.astro";
+
+const termsAppData = {
+    name: "Peajes Argentina - Términos y Condiciones",
+    description: "Términos y Condiciones de uso de la aplicación móvil Peajes Argentina desarrollada por El Mate Company.",
+    logo: "/assets/peajesargentina/iconoPeajesArgentina.png",
+    storeLinks: {
+        apple: "https://apps.apple.com/es/app/peajes-argentina/id6847441302",
+        google: "https://play.google.com/store/apps/details?id=com.app.peajesargentina"
+    }
+};
+---
+
+<Layout
+    title="Términos y Condiciones | Peajes Argentina"
+    description={termsAppData.description}
+    appData={termsAppData}
+    lang="es-AR"
+>
+    <div class="max-w-4xl mx-auto px-4 py-20 mt-16">
+        <div class="flex items-center gap-4 mb-6">
+            <img
+                src="/assets/peajesargentina/iconoPeajesArgentina.png"
+                alt="Ícono de Peajes Argentina"
+                class="w-16 h-16 rounded-2xl shadow-md border border-[#75AADB]/40"
+            />
+            <div>
+                <span class="text-xs font-bold uppercase tracking-wider text-[#5CA2D8]">El Mate Company</span>
+                <h1 class="text-3xl md:text-5xl font-black tracking-tight text-gray-900 dark:text-white">
+                    Términos y Condiciones
+                </h1>
+            </div>
+        </div>
+
+        <p class="text-sm text-gray-500 dark:text-gray-400 mb-8 font-semibold">
+            Última actualización: Enero 2027 • Vigente desde: Enero 2027
+        </p>
+
+        <div class="text-base md:text-lg text-gray-600 dark:text-gray-300 leading-relaxed space-y-6">
+            <p>
+                Al descargar, instalar o utilizar la aplicación móvil <strong>Peajes Argentina</strong> (la "App"), aceptás estos Términos y Condiciones de Uso ("Términos"). La App es desarrollada y operada de forma independiente por Pablo Cavallero bajo el nombre comercial <strong>El Mate Company</strong>. Si no estás de acuerdo con estos Términos, por favor no utilices la App.
+            </p>
+
+            <h2 class="text-2xl font-bold text-gray-900 dark:text-white mt-10 mb-4">1. Descripción del servicio</h2>
+            <p>
+                Peajes Argentina es una herramienta informativa y de registro personal para conductores en la República Argentina. Permite consultar cuadros tarifarios estimados (TelePASE TAG, TelePASE por patente, efectivo, hora pico, feriados y tramos mensuales), visualizar estaciones en el mapa, detectar cruces por GPS durante viajes activos (pórticos Free Flow y cabinas manuales) y organizar el control y conciliación de gastos de peaje.
+            </p>
+
+            <h2 class="text-2xl font-bold text-gray-900 dark:text-white mt-10 mb-4">2. Seguridad vial y uso responsable</h2>
+            <div class="bg-amber-50 dark:bg-amber-950/30 border border-amber-200 dark:border-amber-800 p-5 rounded-xl">
+                <p class="text-amber-900 dark:text-amber-200 font-semibold mb-2">Aviso importante de seguridad:</p>
+                <p class="text-amber-800 dark:text-amber-300 text-sm md:text-base">
+                    <strong>NUNCA manipules el teléfono celular mientras conducís un vehículo.</strong> Configurá tu vehículo, estimá tu viaje o iniciá la detección antes de comenzar a circular, o dejá que un acompañante opere la App. Respetá siempre la Ley Nacional de Tránsito N.º 24.449 y la normativa vial aplicable.
+                </p>
+            </div>
+
+            <h2 class="text-2xl font-bold text-gray-900 dark:text-white mt-10 mb-4">3. Carácter referencial de tarifas y detección GPS</h2>
+            <ul class="list-disc pl-6 space-y-2">
+                <li><strong>Tarifas informativas:</strong> Los precios, recargos, descuentos por pasadas, bandas horarias de hora pico y modalidades de pago mostrados en la App tienen carácter meramente informativo y referencial. Las concesionarias viales y autoridades competentes pueden actualizar cuadros tarifarios, sentidos de cobro o requisitos sin previo aviso.</li>
+                <li><strong>Detección automática por GPS:</strong> El registro de cruces por pórticos Free Flow y cabinas depende de la señal satelital, la precisión del dispositivo y el entorno vial (por ejemplo, autopistas próximas a colectoras). La App incluye opciones para anular o ajustar detecciones, siendo responsabilidad del usuario verificar los cruces y montos reales contra su resumen oficial de TelePASE, tarjeta o comprobante emitido en cabina.</li>
+                <li><strong>Relación con concesionarias y TelePASE:</strong> Peajes Argentina es una aplicación independiente y no tiene vinculación oficial, afiliación ni representación comercial con TelePASE, AUSA, Autopistas del Sol, Grupo Concesionario del Oeste, AUBASA, Corredores Viales S.A., Caminos de las Sierras ni demás concesionarias viales.</li>
+            </ul>
+
+            <h2 class="text-2xl font-bold text-gray-900 dark:text-white mt-10 mb-4">4. Versión Gratuita y Peajes Argentina PRO (Pago Único)</h2>
+            <div class="bg-sky-50 dark:bg-sky-950/30 border border-sky-200 dark:border-sky-800 p-6 rounded-2xl space-y-3">
+                <p class="font-bold text-sky-900 dark:text-sky-200 text-lg">Condiciones de acceso Freemium:</p>
+                <ul class="list-disc pl-6 space-y-2 text-sky-950 dark:text-sky-300 text-sm md:text-base">
+                    <li><strong>Versión Gratuita:</strong> incluye acceso completo al mapa de corredores y estaciones vigentes, detección automática por GPS con ventana flotante, 1 vehículo configurado e historial de los últimos 30 días.</li>
+                    <li><strong>Peajes Argentina PRO (Pago único vitalicio):</strong> mediante un único pago no recurrente (sin suscripción mensual ni anual), desbloqueás exportación de reportes en PDF y CSV, herramientas de conciliación bancaria y generación de textos de reclamo, historial ilimitado, vehículos ilimitados y estimador de corredores.</li>
+                    <li><strong>Procesamiento y reembolsos:</strong> las compras se procesan a través de Google Play Store o Apple App Store y se validan de forma segura mediante RevenueCat. El Mate Company no accede a los datos de tu medio de pago ni gestiona reembolsos por fuera de las políticas de Google Play o Apple App Store.</li>
+                    <li><strong>Restauración de compras:</strong> podés restaurar tu pase PRO en dispositivos compatibles con la misma cuenta de Google Play o Apple ID desde la opción correspondiente en la App.</li>
+                </ul>
+            </div>
+
+            <h2 class="text-2xl font-bold text-gray-900 dark:text-white mt-10 mb-4">5. Almacenamiento local y pérdida de datos</h2>
+            <p>
+                Tus vehículos, patentes, historial de viajes, cruces registrados y conciliaciones se almacenan <strong>de forma local en la memoria de tu dispositivo</strong>. El Mate Company no realiza copias de seguridad en la nube de tu historial y no se hace responsable por la pérdida de datos derivada de desinstalación de la App, eliminación manual, daño, extravío, robo o cambio de teléfono. Te recomendamos exportar periódicamente tus reportes en PDF o CSV si los necesitás para rendición de viáticos o control contable.
+            </p>
+
+            <h2 class="text-2xl font-bold text-gray-900 dark:text-white mt-10 mb-4">6. Reportes de usuarios</h2>
+            <p>
+                Cuando enviás voluntariamente un reporte de tarifa desactualizada, nueva estación o corrección desde la App, autorizás a El Mate Company a utilizar esa información para revisar y mejorar el catálogo público de peajes para todos los usuarios.
+            </p>
+
+            <h2 class="text-2xl font-bold text-gray-900 dark:text-white mt-10 mb-4">7. Propiedad intelectual y uso adecuado</h2>
+            <p>
+                El código fuente, diseño, logotipos, interfaz y base de datos compilada de <strong>Peajes Argentina</strong> son propiedad intelectual de El Mate Company. Las marcas y nombres de concesionarias citados pertenecen a sus respectivos titulares y se muestran con fines estrictamente informativos. Te comprometés a utilizar la App únicamente para fines lícitos, sin realizar ingeniería inversa ni intentar eludir la validación de funciones PRO.
+            </p>
+
+            <h2 class="text-2xl font-bold text-gray-900 dark:text-white mt-10 mb-4">8. Limitación de responsabilidad y ley aplicable</h2>
+            <p>
+                En la máxima medida permitida por la legislación vigente, El Mate Company no será responsable por daños directos, indirectos, lucro cesante, multas de tránsito, recargos por pago tardío o diferencias de facturación resultantes del uso o imposibilidad de uso de la App. Podemos actualizar estos Términos cuando incorporemos mejoras o cambios normativos. Estos Términos se rigen e interpretan conforme a las leyes de la República Argentina.
+            </p>
+
+            <h2 class="text-2xl font-bold text-gray-900 dark:text-white mt-10 mb-4">9. Contacto</h2>
+            <p>
+                Si tenés dudas, reclamos o consultas sobre estos Términos y Condiciones, podés escribirnos a:
+            </p>
+            <div class="bg-gray-50 dark:bg-gray-800/50 p-6 rounded-2xl border border-gray-200 dark:border-gray-700">
+                <p class="font-bold text-gray-900 dark:text-white">El Mate Company</p>
+                <p class="text-[#5CA2D8] font-semibold">
+                    <a href="mailto:elmatecompany@gmail.com" class="hover:underline">elmatecompany@gmail.com</a>
+                </p>
+                <p class="text-gray-500 dark:text-gray-400 text-sm mt-1">
+                    Sitio web: <a href="https://www.elmatecompany.com/peajesargentina" class="underline">www.elmatecompany.com/peajesargentina</a>
+                </p>
+            </div>
+        </div>
+    </div>
+</Layout>
